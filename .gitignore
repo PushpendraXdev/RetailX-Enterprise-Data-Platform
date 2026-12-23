@@ -255,3 +255,6 @@ tmp/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Generated RetailX processing output
+data/processed/

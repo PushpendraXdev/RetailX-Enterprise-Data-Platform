@@ -1,0 +1,8 @@
+
+{
+    "job_name": "customer_activity_flatten",
+    "input_path": "data/raw/customer_activity.jsonl",
+    "output_path": "data/processed/customer_activity",
+    "output_format": "parquet",
+    "write_mode": "overwrite"
+}
