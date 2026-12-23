@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# RetailX challenge data
+data/raw/
+
+# Local generated files
+reports/temp/

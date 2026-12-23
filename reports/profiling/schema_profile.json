@@ -1,0 +1,1094 @@
+[
+    {
+        "file_name": "customer_activity.jsonl",
+        "columns": [
+            "event_id",
+            "event_ts",
+            "customer_id",
+            "event_type",
+            "device",
+            "context"
+        ],
+        "data_types": {
+            "event_id": "object",
+            "event_ts": "object",
+            "customer_id": "object",
+            "event_type": "object",
+            "device": "object",
+            "context": "object"
+        }
+    },
+    {
+        "file_name": "customers.csv",
+        "columns": [
+            "customer_id",
+            "customer_name",
+            "city",
+            "segment",
+            "signup_date",
+            "email"
+        ],
+        "data_types": {
+            "customer_id": "object",
+            "customer_name": "object",
+            "city": "object",
+            "segment": "object",
+            "signup_date": "object",
+            "email": "object"
+        }
+    },
+    {
+        "file_name": "inventory_movements.csv",
+        "columns": [
+            "movement_id",
+            "movement_ts",
+            "store_id",
+            "product_id",
+            "movement_type",
+            "quantity_delta",
+            "reference_id"
+        ],
+        "data_types": {
+            "movement_id": "object",
+            "movement_ts": "object",
+            "store_id": "object",
+            "product_id": "object",
+            "movement_type": "object",
+            "quantity_delta": "int64",
+            "reference_id": "object"
+        }
+    },
+    {
+        "file_name": "products.csv",
+        "columns": [
+            "product_id",
+            "product_name",
+            "category",
+            "unit_cost",
+            "list_price",
+            "supplier_id"
+        ],
+        "data_types": {
+            "product_id": "object",
+            "product_name": "object",
+            "category": "object",
+            "unit_cost": "float64",
+            "list_price": "float64",
+            "supplier_id": "object"
+        }
+    },
+    {
+        "file_name": "products_update_20261016.csv",
+        "columns": [
+            "product_id",
+            "product_name",
+            "category",
+            "unit_cost",
+            "list_price",
+            "supplier_id",
+            "effective_from"
+        ],
+        "data_types": {
+            "product_id": "object",
+            "product_name": "object",
+            "category": "object",
+            "unit_cost": "float64",
+            "list_price": "float64",
+            "supplier_id": "object",
+            "effective_from": "object"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-01.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-02.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-03.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-04.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-05.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-06.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-07.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-08.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-09.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-10.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-11.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-12.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-13.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-14.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-15.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-16.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-17.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-18.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-19.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-20.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-21.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-22.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-23.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-24.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-25.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-26.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-27.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-28.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-29.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_2026-10-30.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "sales_31-31-2026.csv",
+        "columns": [
+            "transaction_id",
+            "transaction_ts",
+            "store_id",
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "discount_pct",
+            "payment_method",
+            "channel",
+            "gross_amount",
+            "net_amount"
+        ],
+        "data_types": {
+            "transaction_id": "object",
+            "transaction_ts": "object",
+            "store_id": "object",
+            "customer_id": "object",
+            "product_id": "object",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "discount_pct": "float64",
+            "payment_method": "object",
+            "channel": "object",
+            "gross_amount": "float64",
+            "net_amount": "float64"
+        }
+    },
+    {
+        "file_name": "stores.csv",
+        "columns": [
+            "store_id",
+            "store_name",
+            "city",
+            "region",
+            "open_date"
+        ],
+        "data_types": {
+            "store_id": "object",
+            "store_name": "object",
+            "city": "object",
+            "region": "object",
+            "open_date": "object"
+        }
+    },
+    {
+        "file_name": "suppliers.csv",
+        "columns": [
+            "supplier_id",
+            "supplier_name",
+            "supplier_city",
+            "risk_tier"
+        ],
+        "data_types": {
+            "supplier_id": "object",
+            "supplier_name": "object",
+            "supplier_city": "object",
+            "risk_tier": "object"
+        }
+    }
+]

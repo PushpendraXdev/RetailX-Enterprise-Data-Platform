@@ -1,0 +1,243 @@
+file_name,issue,record_count,business_impact
+ALL_SALES_FILES,CROSS_FILE_DUPLICATE_TRANSACTION_ID,1000,Transaction IDs repeated across files may cause double counting.
+sales_2026-10-23.csv,DUPLICATE_TRANSACTION_ID,46,Repeated transaction IDs may cause double counting.
+sales_2026-10-07.csv,DUPLICATE_TRANSACTION_ID,44,Repeated transaction IDs may cause double counting.
+sales_2026-10-03.csv,DUPLICATE_TRANSACTION_ID,42,Repeated transaction IDs may cause double counting.
+sales_2026-10-08.csv,DUPLICATE_TRANSACTION_ID,42,Repeated transaction IDs may cause double counting.
+sales_2026-10-20.csv,DUPLICATE_TRANSACTION_ID,42,Repeated transaction IDs may cause double counting.
+sales_2026-10-28.csv,DUPLICATE_TRANSACTION_ID,42,Repeated transaction IDs may cause double counting.
+sales_2026-10-05.csv,DUPLICATE_TRANSACTION_ID,40,Repeated transaction IDs may cause double counting.
+sales_2026-10-04.csv,DUPLICATE_TRANSACTION_ID,38,Repeated transaction IDs may cause double counting.
+sales_2026-10-26.csv,DUPLICATE_TRANSACTION_ID,38,Repeated transaction IDs may cause double counting.
+sales_2026-10-02.csv,DUPLICATE_TRANSACTION_ID,36,Repeated transaction IDs may cause double counting.
+sales_2026-10-06.csv,DUPLICATE_TRANSACTION_ID,36,Repeated transaction IDs may cause double counting.
+sales_2026-10-09.csv,DUPLICATE_TRANSACTION_ID,36,Repeated transaction IDs may cause double counting.
+sales_2026-10-19.csv,DUPLICATE_TRANSACTION_ID,36,Repeated transaction IDs may cause double counting.
+sales_2026-10-11.csv,DUPLICATE_TRANSACTION_ID,34,Repeated transaction IDs may cause double counting.
+sales_2026-10-22.csv,DUPLICATE_TRANSACTION_ID,32,Repeated transaction IDs may cause double counting.
+sales_2026-10-29.csv,DUPLICATE_TRANSACTION_ID,32,Repeated transaction IDs may cause double counting.
+sales_2026-10-30.csv,DUPLICATE_TRANSACTION_ID,32,Repeated transaction IDs may cause double counting.
+sales_2026-10-10.csv,DUPLICATE_TRANSACTION_ID,30,Repeated transaction IDs may cause double counting.
+sales_2026-10-17.csv,DUPLICATE_TRANSACTION_ID,30,Repeated transaction IDs may cause double counting.
+sales_2026-10-18.csv,DUPLICATE_TRANSACTION_ID,30,Repeated transaction IDs may cause double counting.
+sales_2026-10-21.csv,DUPLICATE_TRANSACTION_ID,30,Repeated transaction IDs may cause double counting.
+sales_2026-10-01.csv,DUPLICATE_TRANSACTION_ID,28,Repeated transaction IDs may cause double counting.
+sales_2026-10-12.csv,DUPLICATE_TRANSACTION_ID,28,Repeated transaction IDs may cause double counting.
+sales_2026-10-14.csv,DUPLICATE_TRANSACTION_ID,28,Repeated transaction IDs may cause double counting.
+sales_2026-10-16.csv,DUPLICATE_TRANSACTION_ID,26,Repeated transaction IDs may cause double counting.
+sales_2026-10-24.csv,DUPLICATE_TRANSACTION_ID,26,Repeated transaction IDs may cause double counting.
+sales_2026-10-25.csv,DUPLICATE_TRANSACTION_ID,26,Repeated transaction IDs may cause double counting.
+sales_2026-10-15.csv,DUPLICATE_TRANSACTION_ID,24,Repeated transaction IDs may cause double counting.
+sales_2026-10-27.csv,DUPLICATE_TRANSACTION_ID,24,Repeated transaction IDs may cause double counting.
+sales_2026-10-13.csv,DUPLICATE_TRANSACTION_ID,18,Repeated transaction IDs may cause double counting.
+sales_2026-10-23.csv,EXACT_DUPLICATE_ROWS,23,Duplicate records may inflate sales and revenue.
+sales_2026-10-07.csv,EXACT_DUPLICATE_ROWS,21,Duplicate records may inflate sales and revenue.
+sales_2026-10-08.csv,EXACT_DUPLICATE_ROWS,21,Duplicate records may inflate sales and revenue.
+sales_2026-10-20.csv,EXACT_DUPLICATE_ROWS,21,Duplicate records may inflate sales and revenue.
+sales_2026-10-03.csv,EXACT_DUPLICATE_ROWS,20,Duplicate records may inflate sales and revenue.
+sales_2026-10-05.csv,EXACT_DUPLICATE_ROWS,20,Duplicate records may inflate sales and revenue.
+sales_2026-10-28.csv,EXACT_DUPLICATE_ROWS,20,Duplicate records may inflate sales and revenue.
+sales_2026-10-04.csv,EXACT_DUPLICATE_ROWS,19,Duplicate records may inflate sales and revenue.
+sales_2026-10-26.csv,EXACT_DUPLICATE_ROWS,19,Duplicate records may inflate sales and revenue.
+sales_2026-10-06.csv,EXACT_DUPLICATE_ROWS,18,Duplicate records may inflate sales and revenue.
+sales_2026-10-09.csv,EXACT_DUPLICATE_ROWS,18,Duplicate records may inflate sales and revenue.
+sales_2026-10-19.csv,EXACT_DUPLICATE_ROWS,18,Duplicate records may inflate sales and revenue.
+sales_2026-10-02.csv,EXACT_DUPLICATE_ROWS,17,Duplicate records may inflate sales and revenue.
+sales_2026-10-11.csv,EXACT_DUPLICATE_ROWS,17,Duplicate records may inflate sales and revenue.
+sales_2026-10-22.csv,EXACT_DUPLICATE_ROWS,16,Duplicate records may inflate sales and revenue.
+sales_2026-10-29.csv,EXACT_DUPLICATE_ROWS,16,Duplicate records may inflate sales and revenue.
+sales_2026-10-30.csv,EXACT_DUPLICATE_ROWS,16,Duplicate records may inflate sales and revenue.
+sales_2026-10-10.csv,EXACT_DUPLICATE_ROWS,15,Duplicate records may inflate sales and revenue.
+sales_2026-10-17.csv,EXACT_DUPLICATE_ROWS,15,Duplicate records may inflate sales and revenue.
+sales_2026-10-18.csv,EXACT_DUPLICATE_ROWS,15,Duplicate records may inflate sales and revenue.
+sales_2026-10-01.csv,EXACT_DUPLICATE_ROWS,14,Duplicate records may inflate sales and revenue.
+sales_2026-10-12.csv,EXACT_DUPLICATE_ROWS,14,Duplicate records may inflate sales and revenue.
+sales_2026-10-14.csv,EXACT_DUPLICATE_ROWS,14,Duplicate records may inflate sales and revenue.
+sales_2026-10-21.csv,EXACT_DUPLICATE_ROWS,14,Duplicate records may inflate sales and revenue.
+sales_2026-10-16.csv,EXACT_DUPLICATE_ROWS,13,Duplicate records may inflate sales and revenue.
+sales_2026-10-24.csv,EXACT_DUPLICATE_ROWS,13,Duplicate records may inflate sales and revenue.
+sales_2026-10-25.csv,EXACT_DUPLICATE_ROWS,13,Duplicate records may inflate sales and revenue.
+sales_2026-10-15.csv,EXACT_DUPLICATE_ROWS,12,Duplicate records may inflate sales and revenue.
+sales_2026-10-27.csv,EXACT_DUPLICATE_ROWS,12,Duplicate records may inflate sales and revenue.
+sales_2026-10-13.csv,EXACT_DUPLICATE_ROWS,9,Duplicate records may inflate sales and revenue.
+sales_2026-10-22.csv,GROSS_AMOUNT_MISMATCH,20,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-14.csv,GROSS_AMOUNT_MISMATCH,18,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-07.csv,GROSS_AMOUNT_MISMATCH,17,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-24.csv,GROSS_AMOUNT_MISMATCH,17,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-02.csv,GROSS_AMOUNT_MISMATCH,16,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-23.csv,GROSS_AMOUNT_MISMATCH,16,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-06.csv,GROSS_AMOUNT_MISMATCH,15,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-17.csv,GROSS_AMOUNT_MISMATCH,15,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-30.csv,GROSS_AMOUNT_MISMATCH,15,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-10.csv,GROSS_AMOUNT_MISMATCH,14,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-11.csv,GROSS_AMOUNT_MISMATCH,14,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-13.csv,GROSS_AMOUNT_MISMATCH,14,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-20.csv,GROSS_AMOUNT_MISMATCH,14,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-27.csv,GROSS_AMOUNT_MISMATCH,14,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-05.csv,GROSS_AMOUNT_MISMATCH,13,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-18.csv,GROSS_AMOUNT_MISMATCH,13,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-25.csv,GROSS_AMOUNT_MISMATCH,13,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-29.csv,GROSS_AMOUNT_MISMATCH,13,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-03.csv,GROSS_AMOUNT_MISMATCH,12,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-09.csv,GROSS_AMOUNT_MISMATCH,12,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-21.csv,GROSS_AMOUNT_MISMATCH,12,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-26.csv,GROSS_AMOUNT_MISMATCH,12,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-08.csv,GROSS_AMOUNT_MISMATCH,11,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-12.csv,GROSS_AMOUNT_MISMATCH,11,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-15.csv,GROSS_AMOUNT_MISMATCH,11,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-16.csv,GROSS_AMOUNT_MISMATCH,11,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-19.csv,GROSS_AMOUNT_MISMATCH,11,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-04.csv,GROSS_AMOUNT_MISMATCH,10,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-28.csv,GROSS_AMOUNT_MISMATCH,9,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-01.csv,GROSS_AMOUNT_MISMATCH,7,Gross sales amount does not match quantity multiplied by price.
+sales_2026-10-12.csv,INVALID_DISCOUNT,14,Discount percentage must be between 0 and 1.
+sales_2026-10-06.csv,INVALID_DISCOUNT,10,Discount percentage must be between 0 and 1.
+sales_2026-10-17.csv,INVALID_DISCOUNT,10,Discount percentage must be between 0 and 1.
+sales_2026-10-02.csv,INVALID_DISCOUNT,9,Discount percentage must be between 0 and 1.
+sales_2026-10-14.csv,INVALID_DISCOUNT,9,Discount percentage must be between 0 and 1.
+sales_2026-10-16.csv,INVALID_DISCOUNT,9,Discount percentage must be between 0 and 1.
+sales_2026-10-04.csv,INVALID_DISCOUNT,8,Discount percentage must be between 0 and 1.
+sales_2026-10-20.csv,INVALID_DISCOUNT,8,Discount percentage must be between 0 and 1.
+sales_2026-10-21.csv,INVALID_DISCOUNT,8,Discount percentage must be between 0 and 1.
+sales_2026-10-22.csv,INVALID_DISCOUNT,8,Discount percentage must be between 0 and 1.
+sales_2026-10-11.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-23.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-26.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-27.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-28.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-29.csv,INVALID_DISCOUNT,7,Discount percentage must be between 0 and 1.
+sales_2026-10-09.csv,INVALID_DISCOUNT,6,Discount percentage must be between 0 and 1.
+sales_2026-10-25.csv,INVALID_DISCOUNT,6,Discount percentage must be between 0 and 1.
+sales_2026-10-03.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-05.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-07.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-08.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-13.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-15.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-24.csv,INVALID_DISCOUNT,5,Discount percentage must be between 0 and 1.
+sales_2026-10-01.csv,INVALID_DISCOUNT,4,Discount percentage must be between 0 and 1.
+sales_2026-10-10.csv,INVALID_DISCOUNT,4,Discount percentage must be between 0 and 1.
+sales_2026-10-19.csv,INVALID_DISCOUNT,4,Discount percentage must be between 0 and 1.
+sales_2026-10-30.csv,INVALID_DISCOUNT,4,Discount percentage must be between 0 and 1.
+sales_2026-10-18.csv,INVALID_DISCOUNT,2,Discount percentage must be between 0 and 1.
+sales_2026-10-24.csv,INVALID_QUANTITY,15,Quantity must be a positive number.
+sales_2026-10-02.csv,INVALID_QUANTITY,12,Quantity must be a positive number.
+sales_2026-10-22.csv,INVALID_QUANTITY,12,Quantity must be a positive number.
+sales_2026-10-11.csv,INVALID_QUANTITY,10,Quantity must be a positive number.
+sales_2026-10-23.csv,INVALID_QUANTITY,9,Quantity must be a positive number.
+sales_2026-10-07.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-10.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-15.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-17.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-20.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-30.csv,INVALID_QUANTITY,8,Quantity must be a positive number.
+sales_2026-10-14.csv,INVALID_QUANTITY,7,Quantity must be a positive number.
+sales_2026-10-27.csv,INVALID_QUANTITY,7,Quantity must be a positive number.
+sales_2026-10-29.csv,INVALID_QUANTITY,7,Quantity must be a positive number.
+sales_2026-10-06.csv,INVALID_QUANTITY,6,Quantity must be a positive number.
+sales_2026-10-08.csv,INVALID_QUANTITY,6,Quantity must be a positive number.
+sales_2026-10-16.csv,INVALID_QUANTITY,6,Quantity must be a positive number.
+sales_2026-10-21.csv,INVALID_QUANTITY,6,Quantity must be a positive number.
+sales_2026-10-28.csv,INVALID_QUANTITY,6,Quantity must be a positive number.
+sales_2026-10-09.csv,INVALID_QUANTITY,5,Quantity must be a positive number.
+sales_2026-10-12.csv,INVALID_QUANTITY,5,Quantity must be a positive number.
+sales_2026-10-13.csv,INVALID_QUANTITY,5,Quantity must be a positive number.
+sales_2026-10-03.csv,INVALID_QUANTITY,4,Quantity must be a positive number.
+sales_2026-10-05.csv,INVALID_QUANTITY,4,Quantity must be a positive number.
+sales_2026-10-18.csv,INVALID_QUANTITY,4,Quantity must be a positive number.
+sales_2026-10-19.csv,INVALID_QUANTITY,4,Quantity must be a positive number.
+sales_2026-10-26.csv,INVALID_QUANTITY,4,Quantity must be a positive number.
+sales_2026-10-01.csv,INVALID_QUANTITY,3,Quantity must be a positive number.
+sales_2026-10-25.csv,INVALID_QUANTITY,3,Quantity must be a positive number.
+sales_2026-10-04.csv,INVALID_QUANTITY,2,Quantity must be a positive number.
+sales_31-31-2026.csv,INVALID_TRANSACTION_DATE,150,Invalid dates cannot be assigned to a valid reporting period.
+sales_2026-10-14.csv,INVALID_UNIT_PRICE,11,Unit price must be non-negative.
+sales_2026-10-25.csv,INVALID_UNIT_PRICE,10,Unit price must be non-negative.
+sales_2026-10-05.csv,INVALID_UNIT_PRICE,9,Unit price must be non-negative.
+sales_2026-10-06.csv,INVALID_UNIT_PRICE,9,Unit price must be non-negative.
+sales_2026-10-07.csv,INVALID_UNIT_PRICE,9,Unit price must be non-negative.
+sales_2026-10-13.csv,INVALID_UNIT_PRICE,9,Unit price must be non-negative.
+sales_2026-10-18.csv,INVALID_UNIT_PRICE,9,Unit price must be non-negative.
+sales_2026-10-03.csv,INVALID_UNIT_PRICE,8,Unit price must be non-negative.
+sales_2026-10-04.csv,INVALID_UNIT_PRICE,8,Unit price must be non-negative.
+sales_2026-10-22.csv,INVALID_UNIT_PRICE,8,Unit price must be non-negative.
+sales_2026-10-26.csv,INVALID_UNIT_PRICE,8,Unit price must be non-negative.
+sales_2026-10-09.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-17.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-19.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-23.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-27.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-30.csv,INVALID_UNIT_PRICE,7,Unit price must be non-negative.
+sales_2026-10-10.csv,INVALID_UNIT_PRICE,6,Unit price must be non-negative.
+sales_2026-10-12.csv,INVALID_UNIT_PRICE,6,Unit price must be non-negative.
+sales_2026-10-20.csv,INVALID_UNIT_PRICE,6,Unit price must be non-negative.
+sales_2026-10-21.csv,INVALID_UNIT_PRICE,6,Unit price must be non-negative.
+sales_2026-10-29.csv,INVALID_UNIT_PRICE,6,Unit price must be non-negative.
+sales_2026-10-08.csv,INVALID_UNIT_PRICE,5,Unit price must be non-negative.
+sales_2026-10-16.csv,INVALID_UNIT_PRICE,5,Unit price must be non-negative.
+sales_2026-10-01.csv,INVALID_UNIT_PRICE,4,Unit price must be non-negative.
+sales_2026-10-02.csv,INVALID_UNIT_PRICE,4,Unit price must be non-negative.
+sales_2026-10-11.csv,INVALID_UNIT_PRICE,4,Unit price must be non-negative.
+sales_2026-10-15.csv,INVALID_UNIT_PRICE,3,Unit price must be non-negative.
+sales_2026-10-28.csv,INVALID_UNIT_PRICE,3,Unit price must be non-negative.
+sales_2026-10-24.csv,INVALID_UNIT_PRICE,2,Unit price must be non-negative.
+sales_2026-10-22.csv,NET_AMOUNT_MISMATCH,28,Net sales amount does not match discount calculation.
+sales_2026-10-14.csv,NET_AMOUNT_MISMATCH,27,Net sales amount does not match discount calculation.
+sales_2026-10-02.csv,NET_AMOUNT_MISMATCH,25,Net sales amount does not match discount calculation.
+sales_2026-10-06.csv,NET_AMOUNT_MISMATCH,25,Net sales amount does not match discount calculation.
+sales_2026-10-12.csv,NET_AMOUNT_MISMATCH,25,Net sales amount does not match discount calculation.
+sales_2026-10-17.csv,NET_AMOUNT_MISMATCH,25,Net sales amount does not match discount calculation.
+sales_2026-10-23.csv,NET_AMOUNT_MISMATCH,23,Net sales amount does not match discount calculation.
+sales_2026-10-07.csv,NET_AMOUNT_MISMATCH,22,Net sales amount does not match discount calculation.
+sales_2026-10-20.csv,NET_AMOUNT_MISMATCH,22,Net sales amount does not match discount calculation.
+sales_2026-10-24.csv,NET_AMOUNT_MISMATCH,22,Net sales amount does not match discount calculation.
+sales_2026-10-11.csv,NET_AMOUNT_MISMATCH,21,Net sales amount does not match discount calculation.
+sales_2026-10-27.csv,NET_AMOUNT_MISMATCH,21,Net sales amount does not match discount calculation.
+sales_2026-10-16.csv,NET_AMOUNT_MISMATCH,20,Net sales amount does not match discount calculation.
+sales_2026-10-21.csv,NET_AMOUNT_MISMATCH,20,Net sales amount does not match discount calculation.
+sales_2026-10-29.csv,NET_AMOUNT_MISMATCH,20,Net sales amount does not match discount calculation.
+sales_2026-10-13.csv,NET_AMOUNT_MISMATCH,19,Net sales amount does not match discount calculation.
+sales_2026-10-25.csv,NET_AMOUNT_MISMATCH,19,Net sales amount does not match discount calculation.
+sales_2026-10-26.csv,NET_AMOUNT_MISMATCH,19,Net sales amount does not match discount calculation.
+sales_2026-10-30.csv,NET_AMOUNT_MISMATCH,19,Net sales amount does not match discount calculation.
+sales_2026-10-04.csv,NET_AMOUNT_MISMATCH,18,Net sales amount does not match discount calculation.
+sales_2026-10-05.csv,NET_AMOUNT_MISMATCH,18,Net sales amount does not match discount calculation.
+sales_2026-10-09.csv,NET_AMOUNT_MISMATCH,18,Net sales amount does not match discount calculation.
+sales_2026-10-10.csv,NET_AMOUNT_MISMATCH,18,Net sales amount does not match discount calculation.
+sales_2026-10-03.csv,NET_AMOUNT_MISMATCH,17,Net sales amount does not match discount calculation.
+sales_2026-10-08.csv,NET_AMOUNT_MISMATCH,16,Net sales amount does not match discount calculation.
+sales_2026-10-15.csv,NET_AMOUNT_MISMATCH,16,Net sales amount does not match discount calculation.
+sales_2026-10-28.csv,NET_AMOUNT_MISMATCH,16,Net sales amount does not match discount calculation.
+sales_2026-10-18.csv,NET_AMOUNT_MISMATCH,15,Net sales amount does not match discount calculation.
+sales_2026-10-19.csv,NET_AMOUNT_MISMATCH,15,Net sales amount does not match discount calculation.
+sales_2026-10-01.csv,NET_AMOUNT_MISMATCH,11,Net sales amount does not match discount calculation.
+sales_2026-10-30.csv,UNKNOWN_PRODUCT_ID,12,Product reference is missing from the product master.
+sales_2026-10-19.csv,UNKNOWN_PRODUCT_ID,11,Product reference is missing from the product master.
+sales_2026-10-20.csv,UNKNOWN_PRODUCT_ID,11,Product reference is missing from the product master.
+sales_2026-10-09.csv,UNKNOWN_PRODUCT_ID,10,Product reference is missing from the product master.
+sales_2026-10-07.csv,UNKNOWN_PRODUCT_ID,9,Product reference is missing from the product master.
+sales_2026-10-10.csv,UNKNOWN_PRODUCT_ID,9,Product reference is missing from the product master.
+sales_2026-10-14.csv,UNKNOWN_PRODUCT_ID,9,Product reference is missing from the product master.
+sales_2026-10-11.csv,UNKNOWN_PRODUCT_ID,8,Product reference is missing from the product master.
+sales_2026-10-12.csv,UNKNOWN_PRODUCT_ID,8,Product reference is missing from the product master.
+sales_2026-10-26.csv,UNKNOWN_PRODUCT_ID,8,Product reference is missing from the product master.
+sales_2026-10-02.csv,UNKNOWN_PRODUCT_ID,7,Product reference is missing from the product master.
+sales_2026-10-04.csv,UNKNOWN_PRODUCT_ID,7,Product reference is missing from the product master.
+sales_2026-10-21.csv,UNKNOWN_PRODUCT_ID,7,Product reference is missing from the product master.
+sales_2026-10-22.csv,UNKNOWN_PRODUCT_ID,7,Product reference is missing from the product master.
+sales_2026-10-25.csv,UNKNOWN_PRODUCT_ID,7,Product reference is missing from the product master.
+sales_2026-10-01.csv,UNKNOWN_PRODUCT_ID,6,Product reference is missing from the product master.
+sales_2026-10-03.csv,UNKNOWN_PRODUCT_ID,6,Product reference is missing from the product master.
+sales_2026-10-06.csv,UNKNOWN_PRODUCT_ID,6,Product reference is missing from the product master.
+sales_2026-10-13.csv,UNKNOWN_PRODUCT_ID,6,Product reference is missing from the product master.
+sales_2026-10-05.csv,UNKNOWN_PRODUCT_ID,5,Product reference is missing from the product master.
+sales_2026-10-24.csv,UNKNOWN_PRODUCT_ID,5,Product reference is missing from the product master.
+sales_2026-10-27.csv,UNKNOWN_PRODUCT_ID,5,Product reference is missing from the product master.
+sales_2026-10-28.csv,UNKNOWN_PRODUCT_ID,5,Product reference is missing from the product master.
+sales_2026-10-08.csv,UNKNOWN_PRODUCT_ID,4,Product reference is missing from the product master.
+sales_2026-10-15.csv,UNKNOWN_PRODUCT_ID,4,Product reference is missing from the product master.
+sales_2026-10-16.csv,UNKNOWN_PRODUCT_ID,4,Product reference is missing from the product master.
+sales_2026-10-18.csv,UNKNOWN_PRODUCT_ID,4,Product reference is missing from the product master.
+sales_2026-10-23.csv,UNKNOWN_PRODUCT_ID,4,Product reference is missing from the product master.
+sales_2026-10-17.csv,UNKNOWN_PRODUCT_ID,3,Product reference is missing from the product master.
+sales_2026-10-29.csv,UNKNOWN_PRODUCT_ID,3,Product reference is missing from the product master.
