@@ -1,8 +1,99 @@
 # RetailX – Enterprise Data Engineering Platform
 
-## Project Results – WP1 to WP4
+## 1. Project Overview
 
-### WP1–WP2: Data Investigation, Quality and Reconciliation
+RetailX is an enterprise data engineering project designed to build an end-to-end retail data processing and analytics platform.
+
+The platform processes multiple retail datasets, performs data profiling and validation, builds a dimensional data warehouse, applies PySpark transformations and integrates AWS cloud services for storage, cataloguing and analytical querying.
+
+The project uses Oracle SQL/PLSQL, Python, Pandas, PySpark and AWS technologies.
+
+## 2. Technology Stack
+
+| Category | Technology |
+|---|---|
+| Database | Oracle SQL / PL-SQL |
+| Programming | Python |
+| Data Profiling | Pandas |
+| Big Data Processing | PySpark |
+| Cloud Storage | Amazon S3 |
+| Data Catalog | AWS Glue |
+| Analytics | Amazon Athena |
+| Version Control | Git and GitHub |
+
+## 3. Project Architecture
+
+```text
+                 SOURCE DATA
+                      |
+                      v
+                 RAW DATA
+                      |
+                      v
+             PYTHON / PANDAS
+                PROFILING
+                      |
+                      v
+              ORACLE INGESTION
+                      |
+                      v
+            STAGING AND VALIDATION
+                      |
+             +--------+--------+
+             |        |        |
+             v        v        v
+          ACCEPTED  REJECTED  DUPLICATES
+             |
+             v
+       DATA WAREHOUSE
+       STAR SCHEMA
+             |
+             v
+       SQL ANALYTICS
+             |
+             v
+       BUSINESS RESULTS
+
+
+       CUSTOMER ACTIVITY JSONL
+                 |
+                 v
+              PYSPARK
+                 |
+                 v
+          NESTED JSON FLATTENING
+                 |
+                 v
+           PARQUET DATASET
+                 |
+                 v
+             AMAZON S3
+                 |
+                 v
+          AWS GLUE CATALOG
+                 |
+                 v
+             ATHENA
+```
+
+## 4. Source Data Inventory
+
+The project contains 38 source files.
+
+| Source | Records |
+|---|---:|
+| Customers | 12,000 |
+| Products | 1,200 |
+| Stores | 30 |
+| Suppliers | 250 |
+| Inventory Movements | 50,000 |
+| Customer Activity JSONL | 20,000 |
+| Product Updates | 180 |
+| Sales CSV Files | 300,500 |
+
+## 5. Project Results – WP1 to WP4
+
+### WP1–WP2: Data Investigation, Oracle Ingestion and Validation
 
 #### Data Quality and Reconciliation
 
@@ -20,6 +111,19 @@
 
 All raw sales records were accounted for across valid, rejected and duplicate records.
 
+Identified data quality issues:
+
+- Exact duplicate sales records.
+- Invalid transaction dates.
+- Missing customer IDs.
+- Duplicate transaction IDs.
+- Invalid quantity values.
+- Invalid unit prices.
+- Invalid discount values.
+- Gross amount mismatches.
+- Net amount mismatches.
+- Unknown product IDs.
+
 ### WP3: Data Warehouse
 
 | Table | Records |
@@ -32,9 +136,12 @@ All raw sales records were accounted for across valid, rejected and duplicate re
 | DIM_CHANNEL | 25 |
 | FACT_SALES | 299,054 |
 
+Implementation results:
+
 - Implemented SCD Type 2 for product history.
 - Loaded 249 sales records using the unknown customer dimension member.
 - No unknown product, store or channel mappings in the fact table.
+- Implemented a dimensional star schema.
 
 ### WP4: Business Analytics
 
@@ -44,7 +151,7 @@ All raw sales records were accounted for across valid, rejected and duplicate re
 | Net Revenue | 2,141,343,998.49 |
 | SQL Analytics Queries Executed | 10 |
 
-### Performance Tuning
+#### Performance Tuning
 
 - Evaluated the execution plan for city-wise monthly revenue.
 - Observed a full table scan on `FACT_SALES` with a hash join and group-by operation.
@@ -52,223 +159,124 @@ All raw sales records were accounted for across valid, rejected and duplicate re
 - The optimizer retained the original execution plan, with no estimated cost improvement.
 - Removed the unused test index.
 
----
+## 6. Team Contributions and Workstream Responsibilities
 
-## 1. Project Overview
+### Member 1 – Database Workstream
 
-RetailX is an enterprise data engineering project designed to process retail data from multiple sources, validate data quality, build a structured data warehouse, and enable analytical reporting.
+**WP1–WP4 | Layer 1 to Layer 6**
 
-The platform integrates Oracle SQL/PLSQL, Python, Pandas, PySpark and AWS services to implement a data engineering workflow.
+Responsibilities and implementation:
 
-## 2. Technology Stack
+- Source data investigation.
+- Python and Pandas profiling.
+- Oracle RAW ingestion.
+- STAGING and REJECT processing.
+- PL/SQL validation packages.
+- Data warehouse development.
+- Star schema implementation.
+- SCD Type 2.
+- Data reconciliation.
+- All 10 advanced SQL queries.
+- SQL execution plan analysis and performance tuning.
 
-- **Database:** Oracle SQL / PL-SQL
-- **Programming:** Python
-- **Data Profiling:** Pandas
-- **Big Data Processing:** PySpark
-- **Cloud Storage:** Amazon S3
-- **Metadata Catalog:** AWS Glue Data Catalog
-- **Query Engine:** Amazon Athena
-- **Version Control:** Git and GitHub
+### Member 2 – Cloud Workstream
 
-## 3. Project Architecture
+**WP5–WP7 | Layer 7 to Layer 9**
 
-```text
-Source Data
-    |
-    v
-Raw Data Layer
-    |
-    v
-Data Profiling (Python / Pandas)
-    |
-    v
-Oracle Staging and Validation
-    |
-    v
-Accepted / Rejected / Duplicate Quarantine
-    |
-    v
-Data Warehouse
-(Fact and Dimension Tables)
-    |
-    v
-SQL Analytics and Reporting
+Responsibilities:
 
-Customer Activity JSONL
-    |
-    v
-PySpark Transformation
-    |
-    v
-Flattened Parquet Dataset
-    |
-    v
-Amazon S3
-    |
-    v
-AWS Glue Data Catalog
-    |
-    v
-Amazon Athena
-```
+- Python engineering and parameterized runner integration.
+- PySpark transformations.
+- Nested JSON flattening.
+- Unit tests.
+- AWS S3 integration.
+- AWS Glue Data Catalog.
+- Amazon Athena.
+- Lambda / Step Functions automation.
+- CloudWatch monitoring.
+- Reliability and incident recovery.
 
-## 4. Source Data
+#### Member 2 – Implemented Results
 
-The project contains 38 source files.
+**Completed and verified:**
 
-| Source | Records |
+- Developed a parameterized Python pipeline runner.
+- Implemented nested JSON flattening using PySpark.
+- Processed 20,000 customer activity records.
+- Generated an 8-column Parquet dataset.
+- Created unit tests for transformation and runner.
+- Uploaded Parquet output to Amazon S3.
+- Configured AWS Glue crawler and Data Catalog.
+- Executed analytical queries using Amazon Athena.
+- Verified 20,000 records in the Athena table.
+
+**Pending implementation and validation:**
+
+- Lambda or Step Functions automated workflow.
+- CloudWatch workflow monitoring.
+- Reliability incident simulation and recovery validation.
+- Additional validation-rule test coverage.
+
+## 7. WP5–WP7: Python, PySpark and AWS Cloud Processing
+
+### Python Engineering
+
+- Created a parameterized Python runner.
+- Integrated JSON-based job configuration.
+- Implemented configurable input and output paths.
+- Added output format and write-mode configuration.
+- Created automated unit tests.
+
+### PySpark Transformations
+
+Input:
+
+`data/raw/customer_activity.jsonl`
+
+Processing:
+
+- Read nested customer activity JSON records.
+- Flattened nested device and context fields.
+- Generated a structured dataset.
+
+Output columns:
+
+1. event_id
+2. event_ts
+3. customer_id
+4. event_type
+5. device_type
+6. device_os
+7. campaign
+8. source
+
+Processing result:
+
+| Metric | Result |
 |---|---:|
-| Customers | 12,000 |
-| Products | 1,200 |
-| Stores | 30 |
-| Suppliers | 250 |
-| Inventory Movements | 50,000 |
-| Customer Activity | 20,000 |
-| Product Updates | 180 |
-| Sales CSV Files | 300,500 |
+| Input Records | 20,000 |
+| Output Columns | 8 |
+| Output Format | Parquet |
 
-## 5. Data Quality
+### AWS Integration
 
-Identified data quality issues include:
+**Amazon S3**
 
-- Exact duplicate sales records.
-- Invalid transaction dates.
-- Missing customer IDs.
-- Duplicate transaction IDs.
-- Invalid quantities and prices.
-- Invalid discounts.
-- Gross and net amount mismatches.
-- Unknown product references.
+Transformed Parquet output:
 
-Invalid records are validated during staging and handled through rejection or quarantine processes with reason codes.
+`s3://retailx-data-278626223869/staging/customer_activity/`
 
-Raw source data must remain immutable.
+**AWS Glue**
 
-See `docs/data_quality_report.md` for details.
+- Crawler: `retailx-customer-activity-crawler`
+- Database: `retailx_data_catalog`
+- Table: `customer_activity`
 
-## 6. Business Rules
+**Amazon Athena**
 
-- Source data must remain unchanged.
-- Every source record must be accounted for.
-- Transaction dates must be valid.
-- Quantity must be positive.
-- Prices must be non-negative.
-- Customer, product and store references must be validated.
-- Revenue calculations must reconcile.
-- Product history must preserve changes through SCD Type 2.
-- Pipeline execution should be rerunnable and idempotent.
+Executed analytical queries on the Glue Catalog table.
 
-See `docs/business_rules.md`.
-
-## 7. Source-to-Target Mapping
-
-| Source | Target | Purpose |
-|---|---|---|
-| Sales CSV files | RAW_SALES | Immutable sales ingestion |
-| customers.csv | RAW_CUSTOMERS | Customer master |
-| products.csv | RAW_PRODUCTS | Product master |
-| stores.csv | RAW_STORES | Store master |
-| suppliers.csv | RAW_SUPPLIERS | Supplier master |
-| products_update_20261016.csv | Product staging/history | Product changes |
-| inventory_movements.csv | RAW_INVENTORY_MOVEMENTS | Inventory events |
-| customer_activity.jsonl | Curated activity dataset | Customer event analytics |
-
-Processing flow:
-
-`Raw Sources → Typed Staging → Validation → Accepted/Rejected Records → Dimensions and Fact Tables → Analytics`
-
-Oracle SQL/PLSQL handles relational ingestion, validation and warehouse processing. Python/Pandas handles profiling and orchestration. PySpark handles nested JSON transformation. AWS provides cloud storage, cataloguing and querying.
-
-## 8. Member 2 – Cloud Workstream
-
-Implemented components:
-
-- PySpark nested JSON flattening.
-- Parameterized Python pipeline runner.
-- JSON-based job configuration.
-- Unit tests for transformation and runner.
-- Local Parquet generation.
-- Amazon S3 staging upload.
-- AWS Glue crawler and Data Catalog integration.
-- Athena analytical queries.
-
-### Customer Activity Processing
-
-| Component | Details |
-|---|---|
-| Input | `data/raw/customer_activity.jsonl` |
-| Input records | 20,000 |
-| Output | Flattened Parquet dataset |
-| Output columns | 8 |
-| Glue database | `retailx_data_catalog` |
-| Athena table | `customer_activity` |
-
-## 9. Local Execution
-
-Activate the virtual environment:
-
-```cmd
-.venv\Scripts\activate
-```
-
-Install dependencies if required:
-
-```cmd
-pip install -r requirements.txt
-```
-
-Run the PySpark transformation:
-
-```cmd
-python python/cloud/run_flatten.py
-```
-
-Run the parameterized pipeline:
-
-```cmd
-python python/cloud/runner.py --config python/cloud/config/customer_activity.json
-```
-
-Run unit tests:
-
-```cmd
-pytest python/cloud/tests -v
-```
-
-## 10. AWS Cloud Processing
-
-### Amazon S3
-
-Transformed Parquet dataset location:
-
-```text
-s3://retailx-data-278626223869/staging/customer_activity/
-```
-
-### AWS Glue
-
-Crawler:
-
-```text
-retailx-customer-activity-crawler
-```
-
-Glue database:
-
-```text
-retailx_data_catalog
-```
-
-### Amazon Athena
-
-Table:
-
-```text
-customer_activity
-```
-
-Example analytical query:
+Example:
 
 ```sql
 SELECT event_type, COUNT(*) AS total_events
@@ -277,27 +285,90 @@ GROUP BY event_type
 ORDER BY total_events DESC;
 ```
 
-### Future Enhancement
+Verified total records: 20,000.
 
-AWS Lambda or Step Functions-based automated triggering and CloudWatch workflow monitoring are planned enhancements and are not part of the currently implemented cloud workflow.
+## 8. Local Execution Instructions
 
-## 11. Documentation
+### Activate Virtual Environment
 
-- `docs/data_inventory.md` – Source file inventory.
-- `docs/data_quality_report.md` – Identified data quality issues.
-- `docs/business_rules.md` – Business validation rules.
-- `docs/source_to_target_mapping.md` – Source-to-target mapping.
-- `reports/profiling/` – Data profiling results.
+```cmd
+.venv\Scripts\activate
+```
 
-## 12. Team Contributions
+### Install Dependencies
 
-The project is divided into workstreams covering:
+```cmd
+pip install -r requirements.txt
+```
 
-- Source investigation and data profiling.
-- Oracle ingestion and validation.
-- Data warehouse development.
-- SQL analytics and performance tuning.
-- Python and PySpark engineering.
-- AWS cloud integration.
+### Run PySpark Transformation
 
-**Member 2 contribution:** Cloud processing pipeline, nested JSON flattening, parameterized runner, testing, S3 integration, Glue Data Catalog and Athena validation.
+```cmd
+python python/cloud/run_flatten.py
+```
+
+### Run Parameterized Pipeline
+
+```cmd
+python python/cloud/runner.py --config python/cloud/config/customer_activity.json
+```
+
+### Execute Unit Tests
+
+```cmd
+pytest python/cloud/tests -v
+```
+
+## 9. Documentation Structure
+
+| File / Folder | Description |
+|---|---|
+| `docs/data_inventory.md` | Source data inventory |
+| `docs/data_quality_report.md` | Data quality findings |
+| `docs/business_rules.md` | Business validation rules |
+| `docs/source_to_target_mapping.md` | Source-to-target mapping |
+| `reports/profiling/` | Data profiling results |
+| `python/cloud/` | Cloud processing implementation |
+
+## 10. End-to-End Project Workflow
+
+1. Source data investigation and inventory.
+2. Python and Pandas data profiling.
+3. Oracle RAW data ingestion.
+4. Staging and data validation.
+5. Accepted, rejected and duplicate record classification.
+6. Dimensional data warehouse development.
+7. Star schema and SCD Type 2 implementation.
+8. Source-to-target reconciliation.
+9. Advanced SQL analytics and performance tuning.
+10. Python parameterized pipeline development.
+11. PySpark nested JSON transformation.
+12. Parquet dataset generation.
+13. Amazon S3 integration.
+14. AWS Glue Data Catalog registration.
+15. Amazon Athena analytical querying.
+
+## 11. Future Enhancements
+
+The following components are planned but are not yet verified as implemented:
+
+- AWS Lambda or Step Functions-based automated processing.
+- CloudWatch monitoring and error tracking.
+- Automated incident detection and recovery.
+- Additional validation-rule testing.
+- End-to-end cloud workflow automation.
+
+## 12. Important Notes
+
+- Raw source data must remain immutable.
+- Pipeline processing should be rerunnable and idempotent.
+- Credentials and sensitive configuration must not be committed to Git.
+- Reconciliation and validation results should be supported by execution evidence.
+- Only implemented and tested features are reported as completed.
+
+## 13. Repository
+
+GitHub Repository:
+
+https://github.com/PushpendraXdev/RetailX-Enterprise-Data-Platform
+
