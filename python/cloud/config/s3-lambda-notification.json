@@ -1,0 +1,25 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "RetailXCustomerActivityTrigger",
+      "LambdaFunctionArn": "arn:aws:lambda:ap-south-1:278626223869:function:retailx-customer-activity-trigger",
+      "Events": [
+        "s3:ObjectCreated:*"
+      ],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "prefix",
+              "Value": "staging/customer_activity/"
+            },
+            {
+              "Name": "suffix",
+              "Value": ".parquet"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

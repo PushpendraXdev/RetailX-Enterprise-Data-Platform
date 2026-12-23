@@ -1,0 +1,10 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "glue:StartCrawler",
+      "Resource": "arn:aws:glue:ap-south-1:278626223869:crawler/retailx-customer-activity-crawler"
+    }
+  ]
+}
